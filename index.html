@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TripWire | Privacy Command Center</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">◈</span>
+                <div>
+                    <h2>TripWire</h2>
+                    <small>PRIVACY COMMAND CENTER</small>
+                </div>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav>
+                <a href="#dashboard" class="nav-link active">▦ Dashboard</a>
+                <a href="#contacts" class="nav-link">♙ Bait Contacts</a>
+                <a href="#apps" class="nav-link">▣ App Monitoring</a>
+                <a href="#detection" class="nav-link">
+    ⚡ Smart Detection
+</a>
+                <a href="#alerts" class="nav-link">⚠ Alerts</a>
+                <a href="#history" class="nav-link">◷ Activity History</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>PROTOCOL 03</p>
+                <span>HOSTILE TAKEOVER</span>
+                <small>Contact Privacy Protection</small>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="dashboard">
+
+            <header class="topbar">
+
+                <div>
+                    <p class="welcome">SECURITY OVERVIEW</p>
+                    <h1>Dashboard</h1>
+                </div>
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    System Online
+                </div>
+
+            </header>
+
+            <section class="hero">
+
+                <div>
+                    <p class="hero-label">YOUR PRIVACY. YOUR CONTROL.</p>
+
+                    <h2>Stay Alert.<br>
+                        Stay Protected.
+                    </h2>
+
+                    <p>
+                        Monitor virtual bait contacts and identify
+                        suspicious activity through TripWire.
+                    </p>
+
+                    <button id="setupBtn" class="primary-btn">
+                        + Setup Bait Contacts
+                    </button>
+                </div>
+
+                <div class="hero-symbol">◈</div>
+
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="stat-card">
+                    <span>◉</span>
+                    <p>Monitored Contacts</p>
+                    <h2 id="contactCount">0</h2>
+                    <small>Virtual bait contacts</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>▣</span>
+                    <p>Monitored Apps</p>
+                    <h2 id="appCount">3</h2>
+                    <small>Demo applications</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>⚠</span>
+                    <p>Suspicious Events</p>
+                    <h2 id="alertCount">0</h2>
+                    <small>Detected activities</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>◷</span>
+                    <p>System Status</p>
+                    <h2 class="safe-text">SAFE</h2>
+                    <small>Awaiting events</small>
+                </div>
+
+            </section>
+
+            <!-- BAIT CONTACT MANAGEMENT -->
+
+<section class="contact-section" id="contacts">
+
+    <div class="contact-header">
+        <div>
+            <p class="welcome">VIRTUAL IDENTITY MANAGEMENT</p>
+            <h2>Bait Contacts</h2>
+            <p class="contact-subtitle">
+                Create and manage your monitored virtual identities.
+            </p>
+        </div>
+
+        <span class="contact-limit" id="contactLimit">
+            0 / 5 Contacts
+        </span>
+    </div>
+
+    <!-- Add Contact Form -->
+
+    <div class="contact-form">
+
+        <h3>＋ Create New Bait Contact</h3>
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label for="contactName">Contact Name</label>
+
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Example: Test Contact 01"
+                    maxlength="30"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="contactType">Contact Type</label>
+
+                <select id="contactType">
+                    <option value="email">Email</option>
+                    <option value="phone">Phone</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button id="createContactBtn" class="primary-btn">
+            + Generate Bait Contact
+        </button>
+
+        <p id="formMessage" class="form-message"></p>
+
+    </div>
+
+    <!-- Contact Cards -->
+
+    <div class="contact-list-header">
+        <h3>Monitored Identities</h3>
+        <span>VIRTUAL CONTACTS</span>
+    </div>
+
+    <div id="contactList" class="contact-grid">
+
+        <div class="contact-empty">
+            <span>◈</span>
+            <p>No bait contacts created yet.</p>
+            <small>Create your first virtual identity.</small>
+        </div>
+
+    </div>
+
+</section>
+<!-- STEP 4: MOCK APP SIMULATOR -->
+
+<section class="simulator-section" id="apps">
+
+    <div class="simulator-header">
+        <div>
+            <p class="welcome">CONTROLLED EVENT ENVIRONMENT</p>
+            <h2>Mock App Simulator</h2>
+            <p class="contact-subtitle">
+                Simulate contact usage by demo applications.
+            </p>
+        </div>
+
+        <span class="simulation-badge">
+            ● SIMULATION MODE
+        </span>
+    </div>
+
+    <div class="simulator-info">
+        <span>◈</span>
+        <p>
+            Select an existing virtual bait contact and generate
+            a test event. No real calls, SMS or links are sent.
+        </p>
+    </div>
+
+    <div class="simulator-grid">
+
+        <!-- LOAN APP -->
+
+        <div class="simulator-card">
+
+            <div class="simulator-card-top">
+                <div class="simulator-icon">₹</div>
+                <span class="demo-label">DEMO APP 01</span>
+            </div>
+
+            <h3>Demo Loan App</h3>
+
+            <p class="simulator-description">
+                Simulates an application using a monitored
+                contact for an SMS event.
+            </p>
+
+            <label>Select Bait Contact</label>
+
+            <select class="event-contact-select"
+                id="loanContact">
+            </select>
+
+            <button class="simulate-btn"
+                data-app="loan"
+                data-event="SMS">
+                Simulate SMS Event →
+            </button>
+
+        </div>
+
+        <!-- JOB APP -->
+
+        <div class="simulator-card">
+
+            <div class="simulator-card-top">
+                <div class="simulator-icon">✉</div>
+                <span class="demo-label">DEMO APP 02</span>
+            </div>
+
+            <h3>Demo Job App</h3>
+
+            <p class="simulator-description">
+                Simulates an application using a monitored
+                contact for a call event.
+            </p>
+
+            <label>Select Bait Contact</label>
+
+            <select class="event-contact-select"
+                id="jobContact">
+            </select>
+
+            <button class="simulate-btn"
+                data-app="job"
+                data-event="CALL">
+                Simulate Call Event →
+            </button>
+
+        </div>
+
+        <!-- UTILITY APP -->
+
+        <div class="simulator-card">
+
+            <div class="simulator-card-top">
+                <div class="simulator-icon">⚙</div>
+                <span class="demo-label">DEMO APP 03</span>
+            </div>
+
+            <h3>Demo Utility App</h3>
+
+            <p class="simulator-description">
+                Simulates an application using a monitored
+                contact for a link event.
+            </p>
+
+            <label>Select Bait Contact</label>
+
+            <select class="event-contact-select"
+                id="utilityContact">
+            </select>
+
+            <button class="simulate-btn"
+                data-app="utility"
+                data-event="LINK">
+                Simulate Link Event →
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Event Result -->
+
+    <div id="simulationResult" class="simulation-result"
+        aria-live="polite">
+
+        <span>◈</span>
+        <p>Waiting for simulated events...</p>
+
+    </div>
+
+    <!-- Generated Events -->
+
+    <div class="generated-events">
+
+        <div class="contact-list-header">
+            <h3>Generated Events</h3>
+            <span>SIMULATION LOG</span>
+        </div>
+
+        <div id="generatedEventList">
+
+            <div class="contact-empty">
+                <span>◷</span>
+                <p>No events generated yet.</p>
+                <small>Run a demo app to see events here.</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STEP 5: SMART MISUSE DETECTION -->
+
+<section class="detection-section" id="detection">
+
+    <div class="detection-header">
+        <div>
+            <p class="welcome">INTELLIGENT SECURITY ANALYSIS</p>
+            <h2>Smart Misuse Detection</h2>
+            <p class="contact-subtitle">
+                Analyse simulated events and identify suspicious
+                virtual contact usage.
+            </p>
+        </div>
+
+        <span class="detection-status">
+            ● ENGINE READY
+        </span>
+    </div>
+
+    <!-- Analysis Button -->
+
+    <div class="analysis-control">
+
+        <div>
+            <h3>Detection Engine</h3>
+            <p>Analyse all saved simulation events.</p>
+        </div>
+
+        <button id="analyseBtn" class="primary-btn">
+            ✦ Analyse Events
+        </button>
+
+    </div>
+
+    <!-- Summary Cards -->
+
+    <div class="detection-stats">
+
+        <div class="detection-stat">
+            <span>◈</span>
+            <p>Total Analysed</p>
+            <h2 id="analysedCount">0</h2>
+        </div>
+
+        <div class="detection-stat">
+            <span>✓</span>
+            <p>Matched Events</p>
+            <h2 id="matchedCount">0</h2>
+        </div>
+
+        <div class="detection-stat">
+            <span>⚠</span>
+            <p>High Risk</p>
+            <h2 id="highRiskCount">0</h2>
+        </div>
+
+        <div class="detection-stat">
+            <span>◷</span>
+            <p>Repeated Usage</p>
+            <h2 id="repeatedCount">0</h2>
+        </div>
+
+    </div>
+
+    <!-- Detection Result -->
+
+    <div class="detection-results">
+
+        <div class="detection-result-header">
+            <h3>Detection Results</h3>
+            <span id="analysisTime">NOT ANALYSED</span>
+        </div>
+
+        <div id="detectionList">
+
+            <div class="contact-empty">
+                <span>◈</span>
+                <p>Waiting for analysis.</p>
+                <small>Generate events and click Analyse Events.</small>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Risk Guide -->
+
+    <div class="risk-guide">
+
+        <h3>Risk Classification Guide</h3>
+
+        <div class="risk-guide-grid">
+
+            <div>
+                <span class="risk-dot low-dot"></span>
+                <strong>LOW</strong>
+                <p>0–29 points</p>
+            </div>
+
+            <div>
+                <span class="risk-dot medium-dot"></span>
+                <strong>MEDIUM</strong>
+                <p>30–59 points</p>
+            </div>
+
+            <div>
+                <span class="risk-dot high-dot"></span>
+                <strong>HIGH</strong>
+                <p>60–100 points</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="detection-disclaimer">
+        Note: Results are generated using predefined simulation
+        rules. They do not prove actual contact misuse.
+    </p>
+
+</section>
+            <!-- Lower Section -->
+            <section class="bottom-grid">
+
+                <div class="panel">
+
+                    <div class="panel-heading">
+                        <h3>Recent Activity</h3>
+                        <span>LIVE MONITOR</span>
+                    </div>
+
+                    <div id="activityList" class="activity-list">
+
+                        <div class="empty-state">
+                            <span>◈</span>
+                            <p>No suspicious activity yet.</p>
+                            <small>Your security events will appear here.</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="panel">
+
+                    <div class="panel-heading">
+                        <h3>Quick Actions</h3>
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <button id="addContactBtn">
+                            <span>＋</span>
+                            Add Bait Contacts
+                        </button>
+
+                        <button id="monitorBtn">
+                            <span>▣</span>
+                            View Demo Apps
+                        </button>
+
+                        <button id="historyBtn">
+                            <span>◷</span>
+                            View Activity History
+                        </button>
+
+                    </div>
+
+                    <div class="security-note">
+                        <strong>PRIVACY TIP</strong>
+                        <p>
+                            Use virtual contacts for safe
+                            privacy testing. Never expose
+                            real personal contact details.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <footer>
+                TRIPWIRE © 2026 | PROTOCOL 03 | PRIVACY PROTECTION
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+<!-- STEP 6: ACTIVITY HISTORY & EVIDENCE REPORT -->
+
+<section id="history" class="history-section">
+
+    <div class="section-heading">
+        <h2>📋 Activity History</h2>
+        <p>Track and review all simulated security events.</p>
+    </div>
+
+    <!-- Search and Filters -->
+    <div class="history-filters">
+
+        <input
+            type="text"
+            id="historySearch"
+            placeholder="Search contact or event..."
+            onput="displayactivityhistory()"
+        >
+
+        <select id="riskFilter">
+            <option value="ALL">All Risk Levels</option>
+            <option value="HIGH">High Risk</option>
+            <option value="MEDIUM">Medium Risk</option>
+            <option value="LOW">Low Risk</option>
+        </select>
+<select id="appFilter">
+    <option value="ALL">All Applications</option>
+    <option value="Demo Loan App">Demo Loan App</option>
+    <option value="Demo Job App">Demo Job App</option>
+    <option value="Demo Utility App">Demo Utility App</option>
+</select>
+
+        <button id="resetFiltersBtn">
+            Reset Filters
+        </button>
+
+    </div>
+
+    <!-- History Statistics -->
+    <div class="history-stats">
+
+        <div class="history-stat-card">
+            <h3 id="historyTotal">0</h3>
+            <p>Total Events</p>
+        </div>
+
+        <div class="history-stat-card">
+            <h3 id="historyHigh">0</h3>
+            <p>High Risk</p>
+        </div>
+
+        <div class="history-stat-card">
+            <h3 id="historyContacts">0</h3>
+            <p>Contacts Involved</p>
+        </div>
+
+    </div>
+
+    <!-- Event Timeline -->
+    <div class="history-content">
+
+        <h3>Event Timeline</h3>
+
+        <div id="historyTimeline">
+            <p class="history-empty">
+                No activity history available.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Evidence Report -->
+    <div class="evidence-report">
+
+        <h3>📄 Evidence Report</h3>
+
+        <p>
+            Generate a report from your simulated security events.
+        </p>
+
+        <div id="evidenceSummary">
+            No report generated yet.
+        </div>
+
+        <button id="generateReportBtn">
+            Generate Evidence Report
+        </button>
+
+        <button id="downloadReportBtn">
+            Download Report
+        </button>
+
+        <p id="reportMessage"></p>
+
+    </div>
+
+</section>
+<!-- STEP 7: ADVANCED SECURITY DASHBOARD -->
+
+<section id="advancedDashboard" class="advanced-dashboard">
+
+    <div class="section-heading">
+        <h2>📊 Advanced Security Dashboard</h2>
+        <p>Overview of simulated TripWire activity and risk levels.</p>
+    </div>
+
+    <div class="step7-toolbar">
+        <span id="step7Updated">Dashboard ready</span>
+        <button type="button" id="step7RefreshBtn">
+            Refresh Dashboard
+        </button>
+    </div>
+
+    <!-- Statistics -->
+    <div class="step7-stat-grid">
+
+        <div class="step7-stat-card">
+            <span>Total Events</span>
+            <strong id="step7Total">0</strong>
+            <small>All simulated events</small>
+        </div>
+
+        <div class="step7-stat-card">
+            <span>High Risk</span>
+            <strong id="step7High">0</strong>
+            <small>High risk events</small>
+        </div>
+
+        <div class="step7-stat-card">
+            <span>Medium Risk</span>
+            <strong id="step7Medium">0</strong>
+            <small>Medium risk events</small>
+        </div>
+
+        <div class="step7-stat-card">
+            <span>Low Risk</span>
+            <strong id="step7Low">0</strong>
+            <small>Low risk events</small>
+        </div>
+
+    </div>
+
+    <!-- Charts -->
+    <div class="step7-panels">
+
+        <div class="step7-panel">
+            <h3>Risk Distribution</h3>
+            <div id="step7RiskChart" class="step7-bars">
+                <p>No events available yet.</p>
+            </div>
+        </div>
+
+        <div class="step7-panel">
+            <h3>Application Activity</h3>
+            <div id="step7AppChart" class="step7-bars">
+                <p>No events available yet.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Recent Events -->
+    <div class="step7-panel">
+
+        <h3>Recent Simulated Events</h3>
+
+        <div class="step7-table-wrap">
+
+            <table class="step7-table">
+
+                <thead>
+                    <tr>
+                        <th>Application</th>
+                        <th>Contact</th>
+                        <th>Event</th>
+                        <th>Risk</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+
+                <tbody id="step7RecentEvents">
+                    <tr>
+                        <td colspan="5">No events available yet.</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p class="step7-note">
+            This dashboard displays simulated project data only.
+        </p>
+
+    </div>
+
+</section>
+<!-- =====================================
+     STEP 8: SMART ALERTS & NOTIFICATIONS
+===================================== -->
+
+<section id="smartAlerts" class="smart-alerts-section">
+
+    <div class="section-heading">
+        <h2>🚨 Smart Alerts & Notifications</h2>
+        <p>Real-time alerts from simulated security events.</p>
+    </div>
+
+    <div class="step8-summary">
+        <div class="step8-counter">
+            <span>Total Alerts</span>
+            <strong id="step8TotalAlerts">0</strong>
+        </div>
+
+        <div class="step8-counter">
+            <span>High Risk Alerts</span>
+            <strong id="step8HighAlerts">0</strong>
+        </div>
+
+        <div class="step8-counter">
+            <span>Medium Risk Alerts</span>
+            <strong id="step8MediumAlerts">0</strong>
+        </div>
+    </div>
+
+    <div class="step8-alert-panel">
+        <div class="step8-alert-header">
+            <h3>Alert Center</h3>
+            <button type="button" id="step8ClearAlerts">
+                Clear Alerts
+            </button>
+        </div>
+
+        <div id="step8AlertList">
+            <p class="step8-empty">
+                No alerts yet. Waiting for simulated events.
+            </p>
+        </div>
+    </div>
+
+    <p class="step8-disclaimer">
+        ⚠️ Alerts are generated using simulated project data only.
+    </p>
+
+</section>
+<!-- =====================================
+     STEP 9: INCIDENT RESPONSE CENTER
+===================================== -->
+
+<section id="incidentResponse" class="incident-response-section">
+
+    <div class="section-heading">
+        <h2>🛡️ Incident Response Center</h2>
+        <p>Review and manage simulated security incidents.</p>
+    </div>
+
+    <div class="step9-summary">
+        <div class="step9-card">
+            <span>Total Incidents</span>
+            <strong id="step9Total">0</strong>
+        </div>
+
+        <div class="step9-card">
+            <span>Under Review</span>
+            <strong id="step9Review">0</strong>
+        </div>
+
+        <div class="step9-card">
+            <span>Resolved</span>
+            <strong id="step9Resolved">0</strong>
+        </div>
+    </div>
+
+    <div class="step9-panel">
+        <h3>Incident Management</h3>
+
+        <div id="step9IncidentList">
+            <p>No incidents available yet.</p>
+        </div>
+    </div>
+
+    <p class="step9-note">
+        Incident response actions are simulated for demonstration.
+    </p>
+
+</section>
+
+
+<!-- =====================================
+     STEP 10: SECURITY INTELLIGENCE REPORT
+===================================== -->
+
+<section id="securityIntelligence" class="security-intelligence-section">
+
+    <div class="section-heading">
+        <h2>📈 Security Intelligence & Reports</h2>
+        <p>Analyze simulated security activity and generate a project report.</p>
+    </div>
+
+    <div class="step10-summary">
+
+        <div class="step10-card">
+            <span>Total Events</span>
+            <strong id="step10TotalEvents">0</strong>
+        </div>
+
+        <div class="step10-card">
+            <span>High Risk Events</span>
+            <strong id="step10HighEvents">0</strong>
+        </div>
+
+        <div class="step10-card">
+            <span>Medium Risk Events</span>
+            <strong id="step10MediumEvents">0</strong>
+        </div>
+
+        <div class="step10-card">
+            <span>Low Risk Events</span>
+            <strong id="step10LowEvents">0</strong>
+        </div>
+
+    </div>
+
+    <div class="step10-panel">
+        <h3>Security Analysis</h3>
+
+        <div id="step10Analysis">
+            <p>Waiting for simulated security events.</p>
+        </div>
+    </div>
+
+    <div class="step10-panel">
+        <h3>Generate Security Report</h3>
+
+        <p>
+            Create a downloadable summary of simulated project activity.
+        </p>
+
+        <button type="button" id="step10GenerateReport">
+            📄 Generate Report
+        </button>
+
+        <p id="step10ReportStatus" aria-live="polite"></p>
+    </div>
+
+    <p class="step10-note">
+        ⚠️ This report contains simulated project data only.
+    </p>
+
+</section>
+</body>
+</html>
